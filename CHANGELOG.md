@@ -2,7 +2,10 @@
 
 ## Unreleased
 
-## Etch 1.0.6 — 10-Dec-2026
+## Etch 1.0.7 — 10-Dec-2026
+- Fixed a crash on the picture type drop-down in Manage Covers: a system pop-up menu inside the Mac web view crashed AppKit. Every drop-down in Etch is now drawn by Etch itself.
+- Fixed a crash saving a large cover (about 4 MB) to many files: the save now goes to the engine six files at a time, with only the pictures each batch needs, and old covers kept for Undo stay within 48 MB.
+- Saving shows progress: a bar with files done, the total and the percentage while a long save runs.
 - Fixed Manage Covers on the Mac: the whole picture card was draggable, so WebKit started a drag from the picture type menu and the description box — they didn't work, and changing a cover to Back Cover could crash Etch. Only the picture is the drag handle now.
 - Drags inside Etch (reordering covers, a cover onto a row) always stay with the page; only drags from Finder are taken as files to open.
 
