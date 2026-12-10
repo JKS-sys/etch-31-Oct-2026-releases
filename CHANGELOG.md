@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## Etch 1.0.5 — 10-Dec-2026
+- Fixed a crash when changing a cover (for example to Back Cover): a cover being read for a thumbnail could race the save rewriting the same file. Reads and saves of tags no longer overlap, and a picture with a missing type or description no longer crashes.
+- Crash notes now carry the stack of the thread that died, so a silent abort says where it came from.
+
 ## Etch 1.0.4 — 10-Dec-2026
 - Fixed saving: ⌘S (and every menu command) on the Mac never reached a cell being edited in the list, so Save said "Nothing to save". Open edits in the list and in the tag panel are now taken before any menu command runs.
 - Fixed updating from Etch 1.0.1 and 1.0.2: they only accept their own signing identity, so every release now also carries a copy signed with it; they install that and move on to the Developer ID build on their next check.
