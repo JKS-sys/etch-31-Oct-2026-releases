@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## Etch 1.0.4 — 10-Dec-2026
+- Fixed saving: ⌘S (and every menu command) on the Mac never reached a cell being edited in the list, so Save said "Nothing to save". Open edits in the list and in the tag panel are now taken before any menu command runs.
+- Fixed updating from Etch 1.0.1 and 1.0.2: they only accept their own signing identity, so every release now also carries a copy signed with it; they install that and move on to the Developer ID build on their next check.
+- Files and folders dropped on the window open in Etch: Finder drops are now taken by the window itself, not left to the web view.
+- Updates are stored in Drime (Updates/etch/) instead of R2, and served at ipconfig.co.network/updates/etch.
+
 ## Etch 1.0.3 — 10-Dec-2026
 - Etch moves to your Developer ID (signed and notarised by Apple): update.sh accepts this one planned change of identity by itself and pins the new one, and a self-signed Etch can update itself to it. Users are asked for permissions one last time.
 - Tests on the owner's Mac now also check the free and developer plans.
