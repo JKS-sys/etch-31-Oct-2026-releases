@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## Etch 1.0.6 — 10-Dec-2026
+- Fixed Manage Covers on the Mac: the whole picture card was draggable, so WebKit started a drag from the picture type menu and the description box — they didn't work, and changing a cover to Back Cover could crash Etch. Only the picture is the drag handle now.
+- Drags inside Etch (reordering covers, a cover onto a row) always stay with the page; only drags from Finder are taken as files to open.
+
 ## Etch 1.0.5 — 10-Dec-2026
 - Fixed a crash when changing a cover (for example to Back Cover): a cover being read for a thumbnail could race the save rewriting the same file. Reads and saves of tags no longer overlap, and a picture with a missing type or description no longer crashes.
 - Crash notes now carry the stack of the thread that died, so a silent abort says where it came from.
