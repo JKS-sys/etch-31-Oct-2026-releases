@@ -2,7 +2,22 @@
 
 ## Unreleased
 
-## Etch 1.0.2 — 08-Nov-2026
+## Etch 1.0.3 — 10-Dec-2026
+- Etch moves to your Developer ID (signed and notarised by Apple): update.sh accepts this one planned change of identity by itself and pins the new one, and a self-signed Etch can update itself to it. Users are asked for permissions one last time.
+- Tests on the owner's Mac now also check the free and developer plans.
+- Fixed "Out of memory" with big libraries: list thumbnails are now made two at a time (newest rows first, rows that scrolled away are skipped), at most three covers are read at once, and every decoded picture is released right after use.
+- Fixed windows with a long body (About → Recommended apps) being placed below the bottom of the screen; the fit test now checks that every window sits on the screen.
+- Drag and drop: pictures dropped on a row, the cover box or Manage Covers become covers; the target lights up and says what will happen while dragging; drag the panel cover onto rows to copy it; drag pictures in Manage Covers to reorder them.
+- Accounts API: password sign-in and free sign-up (used when emailed codes are paused), API error messages shown as sent, codes checked while typed, the shop link from the dashboard, the Macs list shown when a plan is full, "Deactivate this Mac", the daily notice from the creator, and the owner's Mac reports to the owner dashboard ("Connected · synced N min ago").
+- The light icon is now the app icon in Finder and the Dock.
+- 3 new sounds, each with its own drawing.
+- Permissions stay granted across updates: the signing requirement is pinned in the repo and checked on every build (also on a fresh clone or a new Mac), and the signing keys come from the dashboard vault, so a build can no longer be signed by a new identity by accident.
+- Quick edits: Copy tags / Paste tags, Title/Sentence/UPPER/lower case, Swap artist and title, move "feat." to the artist, Tidy spaces — in a new Quick Edit menu, the right-click menu and the palette.
+- Logs: a strip with the share of each kind and the last 80 lines as coloured ticks, a self-drawing picture on each new line, a sweep of colour, and a different sound for saves, loads, undo and errors.
+- Small windows: every window and every tab is checked down to 320×260; short windows scroll as one, grids fall to one column, nothing overlaps.
+- Colour: brackets (by depth) and numbers inside list text.
+- 9 new sounds, each with its own drawing.
+- FEATURES.md: every feature by plan (Free, Free with a daily allowance, Pro), ready for the website; a test keeps its numbers equal to what the app enforces.
 - Free plan limits: 15 tag source lookups, 5 exports, 3 Check-up fixes, 3 select-all duplicates, 3 statistics copies and 3 Compare copy-alls a day, and up to 8 action groups. Counted by the engine (a reload can't reset them), back to full at local midnight; a warning when one is left, then Etch Pro opens on that feature with today's allowance as coloured meters. Pro, owner and developer Macs have no limits. Editing, saving, renaming, covers, actions, converters, filters and playlists stay unlimited for everyone.
 - Check for updates: reads the feed (ipconfig.co.network, then GitHub), shows coloured release notes, downloads with a progress bar and a step-by-step log, checks the SHA-256, the signature and that the new Etch is signed by the same identity, then swaps itself and reopens. A quiet daily check can be turned off; any version can be skipped.
 - Etch Pro: plans from the dashboard, sign-in by emailed code, redeem codes, subscriptions (cancel at period end) and Macs on the plan. Licences are Ed25519-signed, bound to this Mac and work offline until they expire. The owner's Mac is Pro by itself. Everything Mp3tag-class stays free; Pro adds the batch tools.

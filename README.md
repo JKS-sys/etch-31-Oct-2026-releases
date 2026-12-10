@@ -19,6 +19,8 @@ Etch is a Mac app for Apple silicon (macOS 11 or newer). Updates: `pour upgrade 
 
 ## What it does
 
+The full list, split into Free and Pro, is in [FEATURES.md](FEATURES.md).
+
 **Tags in every common format.** Reads and writes MP3, AAC/M4A/MP4, FLAC, Ogg Vorbis, Opus, Speex, WMA, Monkey’s Audio, Musepack, WavPack, True Audio, WAV, AIFF, DSF, DSDIFF and Matroska/WebM — ID3v1, ID3v2.3 and ID3v2.4, APEv2, Vorbis comments, MP4/iTunes, ASF and RIFF INFO. Custom fields, multiple values (`A\\\\B`) and Unicode survive every save; data a format keeps without a common name is left untouched.
 
 **Batch editing.** Select any number of files and type once in the tag panel — fields that differ show `< keep >` and stay as they are. Edit cells right in the list (F2, Enter), save with ⌘S, and undo the last save or rename with ⌥⌘Z.
